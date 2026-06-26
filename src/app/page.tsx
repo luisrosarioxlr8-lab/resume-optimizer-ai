@@ -435,7 +435,7 @@ export default function Home() {
           <p style={{ color: T.ink3, fontSize: "0.8rem" }}>
             Open source under the MIT license. Not affiliated with any employer or applicant tracking system.
           </p>
-          <a href="https://github.com" className="roai-btn-ghost" style={{
+          <a href="https://github.com/luisrosarioxlr8-lab/resume-optimizer-ai" className="roai-btn-ghost" style={{
             display: "inline-flex", alignItems: "center",
             padding: "0.4rem 1rem",
             background: "transparent",
