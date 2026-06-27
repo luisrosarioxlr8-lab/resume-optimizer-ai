@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
+import { Space_Grotesk, Archivo } from "next/font/google";
 import "./globals.css";
 import { ConstellationCanvas } from "@/components/constellation";
+
+const display = Space_Grotesk({ subsets: ["latin"], variable: "--font-display", display: "swap" });
+const body = Archivo({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
   title: "Resume Optimizer AI - Transparent job match scoring",
@@ -12,15 +16,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Archivo:ital,wght@0,400;0,500;0,600;1,400&display=swap"
-        />
-      </head>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body style={{ minHeight: "100vh", margin: 0, padding: 0 }}>
         <canvas id="constellation" aria-hidden="true" />
         <ConstellationCanvas />

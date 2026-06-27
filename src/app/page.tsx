@@ -17,7 +17,7 @@ const T = {
 };
 
 const headingSx: React.CSSProperties = {
-  fontFamily: '"Space Grotesk", system-ui, sans-serif',
+  fontFamily: 'var(--font-display), system-ui, sans-serif',
   color: T.ink,
   lineHeight: 1.08,
   letterSpacing: "-0.02em",
@@ -39,7 +39,7 @@ const sectionSx: React.CSSProperties = {
 };
 
 const eyebrowSx: React.CSSProperties = {
-  fontFamily: '"Space Grotesk", system-ui, sans-serif',
+  fontFamily: 'var(--font-display), system-ui, sans-serif',
   fontSize: "0.78rem",
   fontWeight: 600,
   letterSpacing: "0.12em",
@@ -124,10 +124,10 @@ export default function Home() {
             display: "flex", alignItems: "center", justifyContent: "center",
             fontSize: "0.75rem", fontWeight: 700,
             color: "#fff", flexShrink: 0,
-            fontFamily: '"Space Grotesk", system-ui, sans-serif',
+            fontFamily: 'var(--font-display), system-ui, sans-serif',
           }}>AI</span>
           <span className="roai-nav-brandname" style={{
-            fontFamily: '"Space Grotesk", system-ui, sans-serif',
+            fontFamily: 'var(--font-display), system-ui, sans-serif',
             fontWeight: 600, fontSize: "0.9rem", color: T.ink,
           }}>
             Resume Optimizer AI
@@ -145,7 +145,7 @@ export default function Home() {
                 display: "block", padding: "0.4rem 0.75rem",
                 borderRadius: 999, fontSize: "0.875rem",
                 color: T.ink2, fontWeight: 500,
-                fontFamily: '"Space Grotesk", system-ui, sans-serif',
+                fontFamily: 'var(--font-display), system-ui, sans-serif',
                 transition: "color 0.2s, background 0.2s",
               }}>{label}</a>
             </li>
@@ -163,7 +163,7 @@ export default function Home() {
           color: "#fff",
           textDecoration: "none",
           flexShrink: 0,
-          fontFamily: '"Space Grotesk", system-ui, sans-serif',
+          fontFamily: 'var(--font-display), system-ui, sans-serif',
           boxShadow: "0 8px 24px -8px rgba(32,178,166,0.5)",
           cursor: "pointer",
         }}>
@@ -184,7 +184,7 @@ export default function Home() {
             borderRadius: 999,
             fontSize: "0.78rem", fontWeight: 500,
             color: T.teal,
-            fontFamily: '"Space Grotesk", system-ui, sans-serif',
+            fontFamily: 'var(--font-display), system-ui, sans-serif',
             marginBottom: "1.4rem",
           }}>
             <span className="roai-ping" style={{
@@ -233,7 +233,7 @@ export default function Home() {
               fontSize: "1rem", fontWeight: 600,
               color: "#fff",
               textDecoration: "none",
-              fontFamily: '"Space Grotesk", system-ui, sans-serif',
+              fontFamily: 'var(--font-display), system-ui, sans-serif',
               boxShadow: "0 8px 24px -8px rgba(32,178,166,0.5)",
               cursor: "pointer",
             }}>
@@ -248,7 +248,7 @@ export default function Home() {
               fontSize: "1rem", fontWeight: 600,
               color: T.ink2,
               textDecoration: "none",
-              fontFamily: '"Space Grotesk", system-ui, sans-serif',
+              fontFamily: 'var(--font-display), system-ui, sans-serif',
               cursor: "pointer",
             }}>
               View on GitHub
@@ -275,7 +275,7 @@ export default function Home() {
             {STEPS.map((s) => (
               <div key={s.n} className="roai-card" style={cardSx}>
                 <div style={{
-                  fontFamily: '"Space Grotesk", system-ui, sans-serif',
+                  fontFamily: 'var(--font-display), system-ui, sans-serif',
                   fontSize: "0.75rem", fontWeight: 700,
                   letterSpacing: "0.1em", color: T.teal,
                   marginBottom: "1rem",
@@ -339,7 +339,7 @@ export default function Home() {
           <div className="reveal roai-card" style={{ ...cardSx, padding: 0, overflow: "hidden" }}>
             <table className="roai-score-table" style={{
               width: "100%", borderCollapse: "collapse",
-              fontFamily: '"Space Grotesk", system-ui, sans-serif',
+              fontFamily: 'var(--font-display), system-ui, sans-serif',
               fontSize: "0.9rem",
             }}>
               <thead>
@@ -401,7 +401,7 @@ export default function Home() {
               fontSize: "1.05rem", fontWeight: 600,
               color: "#fff",
               textDecoration: "none",
-              fontFamily: '"Space Grotesk", system-ui, sans-serif',
+              fontFamily: 'var(--font-display), system-ui, sans-serif',
               boxShadow: "0 8px 24px -8px rgba(32,178,166,0.5)",
               cursor: "pointer",
             }}>
@@ -425,10 +425,10 @@ export default function Home() {
               borderRadius: "50%",
               display: "flex", alignItems: "center", justifyContent: "center",
               fontSize: "0.7rem", fontWeight: 700, color: "#fff",
-              fontFamily: '"Space Grotesk", system-ui, sans-serif',
+              fontFamily: 'var(--font-display), system-ui, sans-serif',
             }}>AI</span>
             <span style={{
-              fontFamily: '"Space Grotesk", system-ui, sans-serif',
+              fontFamily: 'var(--font-display), system-ui, sans-serif',
               fontWeight: 600, fontSize: "0.85rem", color: T.ink,
             }}>Resume Optimizer AI</span>
           </Link>
@@ -444,7 +444,7 @@ export default function Home() {
             fontSize: "0.82rem", fontWeight: 600,
             color: T.ink2,
             textDecoration: "none",
-            fontFamily: '"Space Grotesk", system-ui, sans-serif',
+            fontFamily: 'var(--font-display), system-ui, sans-serif',
             cursor: "pointer",
           }}>
             GitHub
