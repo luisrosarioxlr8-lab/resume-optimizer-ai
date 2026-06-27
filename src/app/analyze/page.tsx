@@ -91,7 +91,12 @@ export default function AnalyzePage() {
   const [error, setError] = useState("");
   const [warnings, setWarnings] = useState<string[]>([]);
 
-  // Load saved provider settings once on mount.
+  // Load saved provider settings once on mount. These values live in
+  // localStorage (browser-only), so they must be read after mount, not in a
+  // lazy initializer, or server and client first render disagree and React
+  // throws a hydration mismatch. This is a deliberate post-mount sync from an
+  // external store, not the cascading-render pattern the rule targets.
+  /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => {
     const p = getProvider();
     setProvider(p);
@@ -99,6 +104,7 @@ export default function AnalyzePage() {
     setModelState(getModel(p));
     setBaseUrlState(getBaseUrl());
   }, []);
+  /* eslint-enable react-hooks/set-state-in-effect */
 
   function switchProvider(p: ProviderId) {
     setProvider(p);

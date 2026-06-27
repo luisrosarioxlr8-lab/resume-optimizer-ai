@@ -116,7 +116,7 @@ export default function Home() {
       {/* Pill nav */}
       <nav className="roai-nav" aria-label="Site navigation">
         {/* Brand */}
-        <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexShrink: 0 }}>
+        <Link href="/" style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexShrink: 0 }}>
           <span style={{
             width: 34, height: 34,
             background: T.tealG,
@@ -132,7 +132,7 @@ export default function Home() {
           }}>
             Resume Optimizer AI
           </span>
-        </a>
+        </Link>
 
         {/* Links */}
         <ul className="roai-nav-links" style={{
@@ -418,7 +418,7 @@ export default function Home() {
         paddingBottom: "1.8rem",
       }}>
         <div style={{ ...containerSx, display: "flex", flexWrap: "wrap", alignItems: "center", gap: "1rem", justifyContent: "space-between" }}>
-          <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.5rem", textDecoration: "none" }}>
+          <Link href="/" style={{ display: "flex", alignItems: "center", gap: "0.5rem", textDecoration: "none" }}>
             <span style={{
               width: 30, height: 30,
               background: T.tealG,
@@ -431,7 +431,7 @@ export default function Home() {
               fontFamily: '"Space Grotesk", system-ui, sans-serif',
               fontWeight: 600, fontSize: "0.85rem", color: T.ink,
             }}>Resume Optimizer AI</span>
-          </a>
+          </Link>
           <p style={{ color: T.ink3, fontSize: "0.8rem" }}>
             Open source under the MIT license. Not affiliated with any employer or applicant tracking system.
           </p>
