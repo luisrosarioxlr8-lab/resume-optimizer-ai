@@ -106,7 +106,7 @@ The entire codebase is open for you to study, learn from, and build upon. We bel
 **Parts of the prompt originated from TheMindGobblin**
 
 If you use, modify, or distribute this code, please:
-- Credit Luis Rivera as the original creator
+- Credit Luis Rivera as the original creator and TheMindGobblin for creating portions of the prompt that make this work. 
 - Link back to this repository
 - Include this LICENSE file
 - Retain this attribution notice
