@@ -103,7 +103,7 @@ The entire codebase is open for you to study, learn from, and build upon. We bel
 ## Attribution & Creator Notice
 
 **Created by Luis Rivera** (luisrosarioxlr8@gmail.com)
-**Parts of the prompt originated from TheMindGobblin
+**Parts of the prompt originated from TheMindGobblin**
 
 If you use, modify, or distribute this code, please:
 - Credit Luis Rivera as the original creator
