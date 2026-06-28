@@ -18,7 +18,7 @@ This app does the opposite:
 
 ## How it works
 
-1. **Bring your own Claude API key.** Paste it once. It is stored only in your browser (localStorage) and sent with each request. It is never written to a server, a log, or a database. This is what keeps the app free to host at any scale: every user pays only for their own usage.
+1. **Bring your own API key.** Works with Claude, ChatGPT, Gemini, or any OpenAI-compatible LLM. Paste your key once and it is stored only in your browser (localStorage) and sent with each request. It is never written to a server, a log, or a database. This is what keeps the app free to host at any scale. Every user pays only for their own usage.
 2. **Parse.** Your resume (PDF, DOCX, or text) and the job description are turned into structured JSON.
 3. **Score.** A deterministic engine computes the mechanical subscores (keyword coverage, format, education, seniority). The model contributes the semantic ones (skill equivalence, experience relevance, impact) plus plain-language rationales. Weights and the final total are computed by code so the number is always reproducible.
 4. **Optimize.** Get located bullet rewrites, a sharpened summary, and skill suggestions, each labeled safe or needing your confirmation.
@@ -50,7 +50,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000, paste your Claude API key (get one at [console.anthropic.com](https://console.anthropic.com/settings/keys)), and go.
+Open http://localhost:3000, paste your API key for your preferred LLM provider (Claude, OpenAI, Google Gemini, or any OpenAI-compatible model), and go.
 
 There are no server environment variables to set. The app is bring-your-own-key by design.
 
